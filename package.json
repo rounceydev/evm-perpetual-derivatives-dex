@@ -1,0 +1,28 @@
+{
+  "name": "evm-perpetual-derivatives-dex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "dYdX V4-style perpetual futures DEX on EVM L2",
+  "license": "MIT",
+  "workspaces": [
+    "packages/sdk",
+    "services/matching-engine",
+    "services/api",
+    "services/indexer",
+    "services/keeper",
+    "services/settler",
+    "frontend"
+  ],
+  "scripts": {
+    "build:contracts": "cd contracts && forge build",
+    "test:contracts": "cd contracts && forge test -vvv",
+    "dev:matching": "npm run dev -w @perpdex/matching-engine",
+    "dev:api": "npm run dev -w @perpdex/api",
+    "dev:indexer": "npm run dev -w @perpdex/indexer",
+    "dev:keeper": "npm run dev -w @perpdex/keeper",
+    "dev:frontend": "npm run dev -w @perpdex/frontend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
