@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+dist/
+build/
+out/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+keystore/
+secrets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and coverage
+*.log
+logs/
+coverage/
+lcov.info
+.nyc_output/
+
+# Local data
+data/
+var/
+tmp/
+.cache/
+
+# Docker volumes
+postgres-data/
+redis-data/
